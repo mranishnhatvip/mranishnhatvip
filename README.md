@@ -36,11 +36,12 @@ I specialize in App Development, Automation Tools, and Backend Development, work
 🎯 Other Skills: Reverse Engineering, Debugging, AI & Bots
 
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=50F739&background=000000&height=80&lines=Hello+World+I+am+MR+ANISHNHAT+;A+Hacker
 
 ---
 
 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dilutecodes&show_icons=true&theme=tokyonight" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilutecodes&layout=compact&theme=tokyonight" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=mranishnhatvip&show_icons=true&theme=tokyonight" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mranishnhatvip&layout=compact&theme=tokyonight" height="180px"/>
