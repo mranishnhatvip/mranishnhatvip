@@ -1,3 +1,5 @@
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=50F739&background=000000&height=80&lines=Hello+World+I+am+MR+ANISH+NHAT+;A+Coder)
+
 👋 Hey there! I’m Anish (@mranishnhatvip)
 
 🚀 Developer | Automation Enthusiast | App Creator
@@ -34,9 +36,6 @@ I specialize in App Development, Automation Tools, and Backend Development, work
 🔧 Dev Tools: Git, Linux, Termux, Docker
 
 🎯 Other Skills: Reverse Engineering, Debugging, AI & Bots
-
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=50F739&background=000000&height=80&lines=Hello+World+I+am+MR+ANISHNHAT+;A+Hacker
 
 ---
 
